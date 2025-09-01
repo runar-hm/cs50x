@@ -1,6 +1,6 @@
 # CS50x 2025 – Mine løsninger
 
-Dette repoet inneholder mine egne løsninger til problemsettene i [CS50x: Introduction to Computer Science](https://cs50.harvard.edu/x/), Harvard Universitys introduksjonskurs i informatikk.
+Dette repoet inneholder mine løsninger til problemsettene i [CS50x: Introduction to Computer Science](https://cs50.harvard.edu/x/), Harvard Universitys introduksjonskurs i informatikk.
 
 Repoet inneholder ikke "hoved-prosjektet" som er avsluttende oppgave i kurset. Dette vil bli lastet opp i eget repo.
 
