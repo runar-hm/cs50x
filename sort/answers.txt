@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: very fast on sorted list, as it only looks through the list once.
+
+sort2 uses: merge
+
+How do you know?: generally the fastest algorithm, except on sorted list vs bubble algorithm on sorted list.
+
+sort3 uses: selection sort
+
+How do you know?: Spends the same amount of time to sort 50000 numbers if sorted, reversed or random.

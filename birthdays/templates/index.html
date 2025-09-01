@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="/static/styles.css" rel="stylesheet">
+        <title>Birthdays</title>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Birthdays</h1>
+        </div>
+        <div class="container">
+            <div class="section">
+
+                <h2>Add a Birthday</h2>
+                <!-- TODO: Create a form for users to submit a name, a month, and a day -->
+                <form action="/" method="post">
+                    <input autocomplete="off" autofocus name="name" placeholder="name" type="text">
+                    <input autocomplete="off" name="day" type="number" placeholder="Day">
+                    <input autocomplete="off" name="month" type="number" placeholder="Month">
+                    <input type=submit>
+                </form>
+            </div>
+
+            <div class="section">
+
+                <h2>All Birthdays</h2>
+                <table>
+                    <colgroup>
+                            <col span="1" style="visibility: collapse">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Birthday</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Loop through the database entries to display them in this table -->
+                         {% for bday in bdays %}
+                         <tr>
+                            <td id="id">{{ bday.id }}</td>
+                            <td>{{ bday.name }}</td>
+                            <td>{{ bday.day }}.{{ bday.month }}</td>
+                            <td><button class="deletebtn" style="background-color:red">Delete</button></td>
+                         </tr>
+                         {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', function(){
+                document.querySelectorAll(".deletebtn").forEach(function (button){
+                    button.addEventListener('click', function(event){
+                        console.log(event.srcElement);
+                        let id = (event.srcElement).closest('tr').querySelector('#id').innerHTML;
+                        console.log((event.srcElement).closest('tr').querySelector('#id').innerHTML);
+                        fetch("/delete-bday?id=" + id);
+                        window.location.replace("/");
+                    });
+                });
+            });
+
+            //
+            // deletebtn.addEventListener('click', function(event){
+            //     console.log((this).closest('tr').index())
+            // });
+
+        </script>
+    </body>
+</html>

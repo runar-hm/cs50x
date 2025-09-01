@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+{% block title %}
+    Portfolio
+{% endblock %}
+
+{% block main %}
+    <h2>You Portfolio</h2>
+    <table class="table">
+        <tr>
+            <th>symbol</th>
+            <th>invested</th>
+            <th>shares</th>
+            <th>current_price</th>
+            <th>valuation</th>
+        </tr>
+
+        {% for row in portfolio %}
+
+        <tr>
+            <td>{{row.symbol}}</td>
+            <td>{{row.invested}}</td>
+            <td>{{row.quantity}}</td>
+            <td>{{row.current_price}}</td>
+            <td>{{row.valuation}}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <p>Cash: {{ cash }}</p>
+    <p>Total stock valuation: {{ grand_total }}</p>
+{% endblock %}

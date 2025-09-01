@@ -1,0 +1,101 @@
+body{
+  font-family: 'Open Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+
+#logo{
+    -- font-family: "Share Tech Mono", monospace;
+    font-size: 1.5rem;
+    text-align: left;
+}
+
+main{
+    padding-top: 5rem;
+}
+
+header{
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    border-radius: 10px;
+    font-family: "Share Tech Mono", monospace;
+    max-width: 1800px;
+}
+
+
+header a{
+    color: #333333;
+    text-decoration: none;
+    padding-left: 1rem;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+
+.h2-right{
+    font-weight: 650rem;
+
+}
+
+img{
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+#hero img{
+    max-width: 60%;
+}
+
+.hero h1{
+    margin: auto;
+    text-align:right;
+}
+
+#roll-word{
+    text-align:left;
+    color: #5b027f;
+}
+
+
+section{
+    padding-top: 3rem;
+
+}
+
+footer{
+    margin-top: 10rem;
+    margin-left:0;
+    margin-right:0;
+    margin-bottom:none;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+}
+
+footer p{
+    color:white;
+    text-align:center;
+    padding: 1rem;
+}
+
+#large-input{
+    max-width:100%;
+    height:10rem;
+}
+
+#profile-pic{
+    max-width: 250px;
+    border-radius: 30px;
+    border: 2px solid black;
+}
+
+.card img{
+    overflow: hidden;
+    height: 200px;
+    border-radius: 0;
+}

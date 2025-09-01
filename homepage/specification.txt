@@ -1,0 +1,41 @@
+HTML tags:
+<html>
+<head>
+<link>
+<title>
+<body>
+<header>
+<div>
+<a>
+<nav>
+<main>
+<img>
+<h1>
+<h2>
+<h5>
+<p>
+<footer>
+<ol>
+<ul>
+<li>
+
+
+CSS Selectors:
+body{}
+#logo{}
+.h2{}
+:hover{}
+.card img{}
+
+CSS Properties
+border-radius:
+width:
+color:
+font-size
+text-decoration
+
+Javascript:
+Switches out word in hero text on homepage and handles form submission on contact page.
+
+Bootstrap:
+Used for grid placement of sections and divs and used the card component on other page. 

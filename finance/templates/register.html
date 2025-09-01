@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    register
+{% endblock %}
+
+{% block main %}
+
+    <form action="/register" method="post">
+        <input  autofocus autocomplete="off" name="username" placeholder="username">
+        <input  autocomplete="off" name="password" type="password" placeholder="password">
+        <input  autocomplete="off" name="confirmation" type="password" placeholder="confirmation">
+        <button type="submit">submit</button>
+    </form>
+
+{% endblock %}

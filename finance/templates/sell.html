@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Sell
+{% endblock %}
+
+{% block main %}
+    <form action="/sell" method="post">
+        <select name="symbol">
+            <option  disabled selected="selected">Symbol</option>
+            {% for inv in inventory %}
+            <option>{{ inv.symbol }}</option>
+            {% endfor %}
+        </select>
+        <input autocomplete="off" required name="shares" type="number" placeholder="shares">
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}
